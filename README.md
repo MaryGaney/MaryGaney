@@ -190,9 +190,5 @@ I'm a CS grad student at IU Luddy, and most of what I build is for people who do
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MaryGaney/MaryGaney/output/github-snake.svg" alt="Snake eating my GitHub contribution graph" width="100%"/>
-</p>
-
-<p align="center">
   <img src="assets/birds-footer.svg" alt="A cardinal, chickadee, cedar waxwing, goldfinch, and robin on a wire: thanks for flying by!" width="100%"/>
 </p>
