@@ -14,23 +14,23 @@
   <img src="https://img.shields.io/badge/Indiana_University-M.S._CS_'27-C2562A?style=for-the-badge" alt="Indiana University"/>
 </p>
 
-## 🐦 a little about me
+##  a little about me
 
-- 🎓 **M.S. in Computer Science** at IU Luddy (May 2027), after a B.S. in CS with a Software Engineering specialization
-- 🤖 **Research Assistant** in the R-House Robotics Lab, designing social robot apps that are accessible for older adults
-- 💼 **Insurance Technology Intern** at Humana (summer 2026): built a Power Automate flow that brought 34 inboxes and 22,000+ emails a month into one place
-- 🛠️ **Graduate Assistant** at IU, building open-source tools for 30+ student organizations
-- 📜 **Published** three IEEE QCE 2025 papers on quantum entanglement swapping, with two HRI 2027 papers in progress
-- 🗣️ I speak intermediate Spanish and ASL, plus a little Mandarin
+- **M.S. in Computer Science** at IU Luddy (May 2027), after a B.S. in CS with a Software Engineering specialization
+- **Research Assistant** in the R-House Robotics Lab, designing social robot apps that are accessible for older adults
+- **Insurance Technology Intern** at Humana (summer 2026): built a Power Automate flow that brought 34 inboxes and 22,000+ emails a month into one place
+- **Graduate Assistant** at IU, building open-source tools for 30+ student organizations
+- **Published** three IEEE QCE 2025 posters on quantum entanglement swapping, with two HRI 2027 papers in progress!
+- I speak novice Spanish and ASL, plus a little Mandarin
 
 <details>
-<summary>🧶 <b>off the keyboard</b> (click me!)</summary>
+<summary><b>off the keyboard</b> (click me!)</summary>
 <br>
 
 - 🧶 There's almost always a crochet project in my bag
-- 🐦 I love birds, and I'll stop mid-sentence for a cardinal
+- 🐦 I love birds, and I'll stop mid-sentence if I see a cool bird to tell you a fact about it
 - 🐕 Dogs are the best coworkers
-- 🍂 Fall is the best season. Sweaters, leaves, and crisp walks
+- 🍂 Fall is the best season. Sweaters, leaves, and crisp walks!
 
 </details>
 
@@ -100,17 +100,6 @@
   <img src="https://img.shields.io/badge/Jupyter-C2562A?style=for-the-badge&logo=jupyter&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power_Automate-C2562A?style=for-the-badge&logo=powerautomate&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power_BI-C2562A?style=for-the-badge&logo=powerbi&logoColor=white"/>
-</p>
-
-## 📊 github stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaryGaney&show_icons=true&hide_border=true&rank_icon=github&bg_color=1E2D45&title_color=E0A53A&icon_color=C2562A&text_color=F2E6CF" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaryGaney&layout=compact&hide_border=true&bg_color=1E2D45&title_color=E0A53A&text_color=F2E6CF" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MaryGaney/MaryGaney/output/github-snake.svg" alt="Snake eating my contribution graph" width="100%"/>
 </p>
 
 <p align="center">
